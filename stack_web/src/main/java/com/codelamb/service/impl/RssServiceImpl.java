@@ -158,6 +158,11 @@ public class RssServiceImpl implements RssService {
             System.out.println(stockMsg.toString());
 
             stockMsgList.add(stockMsg);
+
+            if (stockMsgList.size() >= 10) {
+                dingTalkApi.sendTextMessage(dingTalkApi.formatStockInfoFromList(stockMsgList));
+                stockMsgList.clear();
+            }
         }
 
         if (!stockMsgList.isEmpty()) {

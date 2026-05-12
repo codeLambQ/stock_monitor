@@ -10,6 +10,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>stack_web</module>
+        <module>stock-mcp</module>
     </modules>
 
     <properties>
